@@ -1,9 +1,9 @@
 Note: These build instructions are a work-in-progress.
-### Dependencies:
+### Dependencies
 * [Android Studio](https://developer.android.com/studio)
 * [NDK and CMake](https://developer.android.com/studio/projects/install-ndk)
 * [Git](https://git-scm.com/download)
-### Cloning Citra in Git:
+### Cloning Citra in Git
 ```
 git clone --recursive https://github.com/citra-emu/citra-android.git
 ```
