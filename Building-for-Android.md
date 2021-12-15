@@ -12,5 +12,8 @@ Citra by default will clone into -
 * `~/citra-android` on Linux
 * And wherever on macOS
 ### Building
-???
+1. On the start up dialog select "Open an Existing Project"
+2. Select the `src/android` directory inside `citra-android`
+3. In `build variants`, make sure you select `Release` as the Active build variant
+
  
