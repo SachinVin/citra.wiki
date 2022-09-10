@@ -1,19 +1,23 @@
-Note: These build instructions are a work-in-progress.
+# Note: These build instructions are a work-in-progress.
 ### Dependencies
 * [Android Studio](https://developer.android.com/studio)
-* [NDK and CMake](https://developer.android.com/studio/projects/install-ndk)
+* [NDK and CMake](https://developer.android.com/studio/projects/install-ndk#default-version)
 * [Git](https://git-scm.com/download)
 ### Cloning Citra in Git
 ```
-git clone --recursive https://github.com/citra-emu/citra-android.git
+git clone --recursive https://github.com/citra-emu/citra.git
 ```
-Citra by default will clone into -
-* `C:\Users\<user-name>\citra-android` on Windows
-* `~/citra-android` on Linux
+Citra by default will be cloned into -
+* `C:\Users\<user-name>\citra` on Windows
+* `~/citra` on Linux
 * And wherever on macOS
 ### Building
-1. On the start up dialog select "Open an Existing Project"
-2. Select the `src/android` directory inside `citra-android`
-3. In `build variants`, make sure you select `Release` as the Active build variant
+1. Start Android Studio, on the startup dialog select "Open".
+2. Navigate to the `citra` directory and select the `src/android` directory.
+3. In `Build > Select Build Variant`, select `release` or `relWithDebInfo` as the "Active build variant".
+4. Build the project with `Build > Select Build Variant` and run it on an Android device with `Run > Run 'app'`.
+
+### Additional Resources
+https://developer.android.com/studio/intro
 
  
